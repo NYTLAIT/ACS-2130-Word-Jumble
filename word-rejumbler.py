@@ -15,7 +15,7 @@ def digitize_word(word):
 
 
 def create_digitized_word_map():
-    '''Create a json file of digitized words of mac and linux built in words file'''
+    '''Create a json file of digitized words of mac and linux built in words file and return the dictionary'''
     # Turn words in the built in file into a list
     with open('/usr/share/dict/words', 'r', encoding='utf-8') as infile:
         raw = infile.read()
@@ -35,6 +35,8 @@ def create_digitized_word_map():
     # Create json file to dump the words_codes
     with open('words_codes.json', 'w', encoding='utf-8') as outfile:
         json.dump(words_codes, outfile, indent=4)
+
+    return words_codes
 
 
 def load_digitized_word_map():
