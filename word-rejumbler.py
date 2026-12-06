@@ -53,7 +53,6 @@ def unjumble_word(word, words_codes):
     else:
         print('No word found')
 
-
 if __name__ == '__main__':
     # create_digitized_word_map()
     words_codes = load_digitized_word_map()
@@ -64,6 +63,14 @@ if __name__ == '__main__':
     print(unjumble_word('EILNST', words_codes))  # --> ['ENLIST', 'LISTEN', 'SILENT', 'TINSEL']
     print(unjumble_word('ERCDEPI', words_codes))
     print(unjumble_word('TNKISNSI', words_codes))
+
+    print(unjumble_word('TEFON', words_codes)) # -> often
+    print(unjumble_word('SOKIK', words_codes)) # -> kiosk
+    print(unjumble_word('NIUMEM', words_codes)) # -> immune
+    print(unjumble_word('SICONU', words_codes)) # -> cousin
+
+    print(unjumble_word('TNKISNSI', words_codes)) # -> sinksint in-sksint sintks, stinks -> in-stinks
+
 
 
 # Idea for phrases: 
