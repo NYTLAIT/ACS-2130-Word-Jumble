@@ -11,4 +11,4 @@ Assignment: https://github.com/Tech-at-DU/ACS-2130-Core-Data-Structures/blob/mas
 - Last word: __in-stinks__?
 
 # What, How, Why?
-Word Jumble functions turns each word into a 26 digit number with each digit representing the count of ow many times a letter appeared. The last digit is for hypens. It logs it into dictionary where new words can be transformed into the digitized code and looked up in the dictionary. Idea taken from binary mechanics and dictionary uses.
+Word Jumble functions turns each word into a 26 digit number with each digit representing the count of how many times a letter appeared. The last digit is for hypens. It logs it into dictionary where new words can be transformed into the digitized code and looked up in the dictionary. Idea taken from binary mechanics and dictionary uses.
